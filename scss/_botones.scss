@@ -1,0 +1,21 @@
+//=============================================
+// Botones
+//=============================================
+
+.btn-primario{
+	@include boton($color-primario);
+}
+
+.btn-secundario{
+	@include boton($color-secundario);
+}
+
+.btn-linea{
+	@include boton(transparent, $color-primario);
+	border: 2px solid $color-primario;
+
+	&:hover{
+		background: $color-primario;
+		color: $color-claro;
+	}
+}

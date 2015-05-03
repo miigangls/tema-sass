@@ -1,0 +1,23 @@
+//=============================================
+// Tarjetas
+//=============================================
+
+.tarjeta{
+	background: $color-claro;
+	padding: $espacio * 2;
+	margin-bottom: $espacio * 2;
+
+	@include border-radius;
+	@include sombra;
+
+	h3{
+		margin-top: 0;
+		color: $color-primario;
+	}
+
+	.precio{
+		font-size: 24px;
+		font-weight: bold;
+		color: $color-secundario;
+	}
+}
