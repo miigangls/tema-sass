@@ -1,0 +1,92 @@
+//=============================================
+// Hoja principal del tema
+//=============================================
+
+@import "variables";
+@import "mixins";
+@import "botones";
+@import "tarjetas";
+
+body{
+	font-family: $fuente-base;
+	font-size: $tamano-base;
+	color: $color-texto;
+	background: $color-fondo;
+	margin: 0;
+}
+
+.contenedor{
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 0 $espacio;
+}
+
+// Cabecera
+.cabecera{
+	background: $color-primario;
+	color: $color-claro;
+	padding: $espacio * 2 0;
+
+	h1{
+		margin: 0 0 $espacio / 3;
+	}
+
+	p{
+		margin: 0;
+		opacity: 0.8;
+	}
+}
+
+// Navegación
+.navegacion{
+	background: darken($color-primario, 8%);
+
+	ul{
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	li{
+		display: inline-block;
+	}
+
+	a{
+		display: block;
+		padding: $espacio;
+		color: $color-claro;
+		text-decoration: none;
+
+		@include transicion(background);
+
+		&:hover{
+			background: $color-secundario;
+		}
+	}
+}
+
+// Rejilla de tarjetas
+.rejilla{
+	padding: $espacio * 2 0;
+
+	@include desde($bp-tablet){
+		.columna{
+			float: left;
+			width: 32%;
+			margin-right: 2%;
+
+			&:last-child{
+				margin-right: 0;
+			}
+		}
+	}
+}
+
+// Pie de página
+.pie{
+	background: $color-primario;
+	color: $color-claro;
+	text-align: center;
+	padding: $espacio * 2 0;
+	margin-top: $espacio * 2;
+}
