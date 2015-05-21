@@ -16,8 +16,7 @@ body{
 }
 
 .contenedor{
-	max-width: 960px;
-	margin: 0 auto;
+	@include centrar-bloque(960px);
 	padding: 0 $espacio;
 }
 

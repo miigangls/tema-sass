@@ -27,6 +27,13 @@
 	}
 }
 
+// Centra un bloque horizontalmente
+@mixin centrar-bloque($ancho: 960px){
+	max-width: $ancho;
+	margin-left: auto;
+	margin-right: auto;
+}
+
 // Botón con variantes de color
 @mixin boton($fondo, $texto: $color-claro){
 	display: inline-block;
