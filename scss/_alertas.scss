@@ -1,0 +1,29 @@
+//=============================================
+// Alertas
+//=============================================
+
+.alerta{
+	padding: $espacio;
+	margin-bottom: $espacio;
+	border: 1px solid transparent;
+
+	@include border-radius;
+}
+
+.alerta-exito{
+	background: lighten(#27ae60, 50%);
+	border-color: #27ae60;
+	color: darken(#27ae60, 15%);
+}
+
+.alerta-error{
+	background: lighten($color-secundario, 38%);
+	border-color: $color-secundario;
+	color: darken($color-secundario, 15%);
+}
+
+.alerta-info{
+	background: lighten(#3498db, 40%);
+	border-color: #3498db;
+	color: darken(#3498db, 15%);
+}

@@ -81,6 +81,33 @@
   color: #e74c3c;
 }
 
+.alerta {
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid transparent;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+}
+
+.alerta-exito {
+  background: #ddf7e8;
+  border-color: #27ae60;
+  color: #19703e;
+}
+
+.alerta-error {
+  background: #fceae9;
+  border-color: #e74c3c;
+  color: #bf2718;
+}
+
+.alerta-info {
+  background: #e1f0fa;
+  border-color: #3498db;
+  color: #1d6fa5;
+}
+
 body {
   font-family: "Open Sans", sans-serif;
   font-size: 14px;
